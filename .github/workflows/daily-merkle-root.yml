@@ -1,0 +1,39 @@
+name: Daily Merkle Transparency Root
+
+on:
+  schedule:
+    - cron: '40 6 * * *' # Runs at 06:40 UTC daily after 06:25 UTC self-heal
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish-merkle-root:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Compute daily SHA-256 Merkle root
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+        run: node daily-merkle-root.mjs
+
+      - name: Commit daily transparency root
+        run: |
+          git config user.name "avl-transparency-bot"
+          git config user.email "bot@aivendorledger.org"
+          git add merkle-roots/
+          if ! git diff --cached --quiet; then
+            git commit -m "transparency: daily Merkle root $(date -u +%Y-%m-%d)"
+            git push
+          else
+            echo "No changes to merkle-roots/ for today."
+          fi
