@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "log_type": "daily_merkle_transparency_root",
   "date_utc": "2026-12-31",
-  "generated_utc": "2026-12-31T03:49:19Z",
+  "generated_utc": "2026-12-31T07:37:52Z",
   "hash_algorithm": "SHA-256",
   "tree_spec": "RFC-6962-domain-separated-binary-merkle",
   "leaf_domain_prefix": "0x00",
