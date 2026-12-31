@@ -2,16 +2,16 @@
   "schema_version": "1.0",
   "log_type": "daily_merkle_transparency_root",
   "date_utc": "2026-12-31",
-  "generated_utc": "2026-12-31T07:37:52Z",
+  "generated_utc": "2026-12-31T07:49:25Z",
   "hash_algorithm": "SHA-256",
   "tree_spec": "RFC-6962-domain-separated-binary-merkle",
   "leaf_domain_prefix": "0x00",
   "node_domain_prefix": "0x01",
-  "combined_merkle_root": "8b22ee8c2315cf984c0329ce2c3663a63d6d1118717a65ba081b620ee16d9241",
+  "combined_merkle_root": "3b54fbefb43bd2cc0b7f5e87cd433b78cbbcb6875d900c827682b141cdb02adf",
   "total_leaves": 327,
   "editions": {
     "avl": {
-      "merkle_root": "48ccb004eaf04d3252f9597dde2f0dd7c734adbebae7bb9ea2bd6362f1b52cc3",
+      "merkle_root": "f30b6bad2b58916495f72f8b1f9efd1fe05d0338a20689563a2f12e3161a8709",
       "leaf_count": 227,
       "verified_count": 221,
       "blocked_waf_count": 3,
@@ -1215,6 +1215,17 @@
       "tsa_verified": true
     },
     {
+      "site_code": "avl",
+      "canonical_key": "tabnine:security",
+      "vendor": "Tabnine",
+      "snapshot_ref": "SNAP-20261231-f576d434c5",
+      "observed_utc": "2026-12-31T06:25:44.849713+00:00",
+      "fetch_outcome": "network_error",
+      "norm_sha256": null,
+      "row_hash": "5a6f37eae435976ad1e58be8eeab60b67f977547d697d7c419208f27b702e248",
+      "tsa_verified": true
+    },
+    {
       "site_code": "eual",
       "canonical_key": "eual:deepl:privacy",
       "vendor": "DeepL",
@@ -1762,17 +1773,6 @@
       "fetch_outcome": "verified",
       "norm_sha256": "565f0b50fd583c78c572202d4d2f892df632bbe351c74270fae36edec9f1cf08",
       "row_hash": "86ec8e3422022b7e5b062a79706b023bdfd9be4721564f710a8b0f00829481ce",
-      "tsa_verified": true
-    },
-    {
-      "site_code": "avl",
-      "canonical_key": "tabnine:security",
-      "vendor": "Tabnine",
-      "snapshot_ref": "SNAP-20261231-1bca418e75",
-      "observed_utc": "2026-12-31T03:27:16.724392+00:00",
-      "fetch_outcome": "network_error",
-      "norm_sha256": null,
-      "row_hash": "86fe4099af08521028762af31b6ddaa2b550cd83eaad01f03473b4633d8c1749",
       "tsa_verified": true
     },
     {
